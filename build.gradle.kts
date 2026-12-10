@@ -25,7 +25,7 @@ labyMod {
         namespace = "autohgw"
         displayName = "AutoHGW"
         author = "gvvv"
-        description = "Send HGW in Minecraft chat using a configurable hotkey."
+        description = "Sends HGW in Minecraft chat when the configured hotkey is pressed."
         minecraftVersion = "*"
         version = rootProject.version.toString()
     }
