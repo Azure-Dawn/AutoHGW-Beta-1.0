@@ -15,7 +15,7 @@ labyMod {
         registerVersion(versions.toTypedArray()) {
             runs {
                 getByName("client") {
-                    // devLogin = true
+                    // Set devLogin = true to use a Minecraft account in the development client.
                 }
             }
         }
