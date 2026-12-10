@@ -1,0 +1,40 @@
+# AutoHGW
+
+AutoHGW is a LabyMod 4 addon that sends the chat message `HGW` when the configured keyboard shortcut is pressed.
+
+## Description
+
+AutoHGW makes sending the `HGW` message in Minecraft chat quick and convenient. The addon provides an enable/disable setting and a configurable hotkey. The default hotkey is **H**.
+
+The message is only sent when the addon is enabled, the configured key is pressed, and no screen or menu is open.
+
+## Features
+
+- Sends `HGW` to the Minecraft chat when the configured hotkey is pressed.
+- Configurable hotkey (default: **H**).
+- Enable or disable the addon in the LabyMod settings.
+- Avoids triggering while a screen or menu is open.
+
+## Configuration
+
+Open the LabyMod addon settings for **AutoHGW**:
+
+1. Enable or disable AutoHGW.
+2. Change **Send HGW Hotkey** to the key you want to use.
+3. Press the configured key in-game to send `HGW`.
+
+## Build
+
+The project uses the official [LabyMod 4 addon template](https://github.com/LabyMod/addon-template).
+
+Requirements:
+- JDK 25
+- Git
+
+Build the addon with:
+
+```bash
+./gradlew build
+```
+
+The release JAR is created by the LabyGradle release task used in the official template workflow.
